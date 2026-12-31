@@ -186,7 +186,7 @@ xv6.
 
 Status: done on 2026-11-14.
 
-- On https://stiven-gjekaj.github.io/hartwood/, Linux boots to the BusyBox
+- On https://zerowarnings.github.io/hartwood/, Linux boots to the BusyBox
   shell, and `uname -a`, `ls /` and `head -4 /proc/cpuinfo` typed in the
   xterm.js console give the same output as in the terminal. The page
   showed 53 million steps a second in a Chromium browser.

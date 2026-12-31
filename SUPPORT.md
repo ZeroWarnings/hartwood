@@ -17,7 +17,7 @@
 ## Ask a question or report a problem
 
 - Search the existing
-  [issues](https://github.com/Stiven-Gjekaj/hartwood/issues) first, in case
+  [issues](https://github.com/ZeroWarnings/hartwood/issues) first, in case
   somebody has already asked.
 - If you found a bug, open a bug report.
 - If you want a feature, open a feature request.
