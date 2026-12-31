@@ -4,6 +4,9 @@
 
 # Contributing to hartwood
 
+Read the [rules of the ZeroWarnings organization](https://github.com/ZeroWarnings/.github/blob/main/CONTRIBUTING.md) first.
+They apply to this repository too.
+
 Thanks for your interest in hartwood.
 It emulates an RV64GC hart and the devices of the QEMU `virt` machine, and
 it boots xv6 and Linux in a terminal and in the browser.
